@@ -102,7 +102,21 @@ This means:
 * Owner → `7` → `rwx`
 * Group → `5` → `r-x`
 * Others → `5` → `r-x`
+
 ---
+
+## -R flag in chmod
+
+The -R flag stands for Recursive. It applies permission changes to a directory and all files and subdirectories inside it.
+
+```bash
+chmod -R permissions directory_name
+```
+```bash
+chmod -R 755 myfolder/
+```
+---
+
 ## Umask – Default File Permissions
 
 In Linux, `umask` determines the default permissions assigned to newly created files and directories by masking (removing) specific permissions.
