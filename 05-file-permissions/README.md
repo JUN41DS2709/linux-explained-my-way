@@ -127,7 +127,9 @@ Directory: 777 - 022 = 755 (rwxr-xr-x)
 ```
 
 **Note:** This is a simplified subtraction model. Technically, umask works by masking permission bits, not ordinary arithmetic subtraction. Also, files do not receive execute permissions by default.
+
 ---
+
 
 # Special Permissions: SetUID, SetGID, and Sticky Bit
 
