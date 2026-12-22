@@ -102,7 +102,31 @@ This means:
 * Owner → `7` → `rwx`
 * Group → `5` → `r-x`
 * Others → `5` → `r-x`
+---
+## Umask – Default File Permissions
 
+In Linux, `umask` determines the default permissions assigned to newly created files and directories by masking (removing) specific permissions.
+
+- **Default file permission:** `666`
+- **Default directory permission:** `777`
+
+To calculate the initial permissions, subtract the `umask` value from the default permission values.
+
+**Formula:**
+
+```bash
+File permissions      = 666 - umask
+Directory permissions = 777 - umask
+```
+
+**Example:** If the umask value is `022`:
+
+```bash
+File:      666 - 022 = 644 (rw-r--r--)
+Directory: 777 - 022 = 755 (rwxr-xr-x)
+```
+
+**Note:** This is a simplified subtraction model. Technically, umask works by masking permission bits, not ordinary arithmetic subtraction. Also, files do not receive execute permissions by default.
 ---
 
 # Special Permissions: SetUID, SetGID, and Sticky Bit
